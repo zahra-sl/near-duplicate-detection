@@ -9,13 +9,12 @@ Pipeline stages (in order):
     1. Character normalization (unicode + Persian character folding)
     2. Punctuation stripping
     3. Whitespace collapsing
-    4. Stop word removal (English + Persian)
-    5. Tokenization
+    4. Tokenization
+    5. Stop word removal (English + Persian)
     6. Word shingle ("k-gram") construction
 
 The pipeline is intentionally dependency-free (stdlib only) so that it can
-run on any machine without extra installs, and so behaviour is fully
-transparent for the technical report.
+run on any machine without extra installs and every step is easy to follow.
 """
 
 from __future__ import annotations

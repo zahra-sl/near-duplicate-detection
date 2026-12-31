@@ -15,8 +15,7 @@ Given two sets A and B, the Jaccard similarity is::
     J(A, B) = |A intersect B| / |A union B|
 
 Computing J exactly for every pair in a large collection is O(n^2) in the
-number of documents (see the technical report, section "Complexity of
-exact pairwise comparison"). MinHash lets us *estimate* J(A, B) from two
+number of documents, because n documents form n(n-1)/2 pairs. MinHash lets us *estimate* J(A, B) from two
 short signature vectors instead of the full shingle sets, and -- combined
 with LSH (see ``lsh.py``) -- lets us avoid ever comparing most pairs at all.
 

@@ -104,7 +104,7 @@ def best_threshold_row(sweep_rows: List[Dict]) -> Dict:
     Ties are broken in favor of the *first* (i.e. lowest) threshold reached
     while scanning in ascending order, matching the convention used
     throughout this project's threshold-selection experiments (see
-    docs/report.pdf, "Parameter selection").
+    docs/report.pdf, "Choosing the parameters").
     """
     best = None
     for row in sweep_rows:
