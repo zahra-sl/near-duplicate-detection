@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Datasets: only the notes and the small demo file are tracked
+data/raw/*
+!data/raw/README.md
+!data/raw/quora/
+data/raw/quora/*
+!data/raw/quora/sample_pairs.csv
+data/processed/*
+!data/processed/README.md
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
