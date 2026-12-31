@@ -21,7 +21,7 @@ Each method was tested on labelled pairs, using the threshold that gives it the 
 | Short questions, 60 pairs | SimHash | 0.556 | 1.000 | 0.714 |
 
 - **The threshold matters more than the method.** With the default thresholds and three-word shingles, both methods miss more than 90% of the PAN-PC-11 cases.
-- **Single words work better than three-word shingles on both datasets.** On PAN-PC-11, the best F1 of MinHash is 0.782 with three-word shingles and 0.921 with single words.
+- **Single words work better than three-word shingles on both datasets.** On PAN-PC-11, the best F1 of MinHash is 0.782 with three-word shingles and 0.921 with single words. Most of this gap comes from the signature: 128 values cannot measure a very small overlap.
 - **SimHash is faster.** It needed about a third of the time per pair, but it raises more false alarms.
 - **LSH saves most of the work.** On the 11 sample documents it checks 3 of the 55 possible pairs and still finds every pair above the similarity threshold.
 
