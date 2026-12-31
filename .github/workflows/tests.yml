@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -r requirements.txt -e .
+      - run: pytest -v
+      - name: Run the corpus search on the sample documents
+        run: >
+          python -m plagiarism_engine.cli corpus
+          --data data/sample_corpus
+          --threshold 0.25
+          --output outputs/candidates.csv
